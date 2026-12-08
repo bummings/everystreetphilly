@@ -354,3 +354,127 @@ h2,
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Text-first homepage, with the map as the primary action. */
+.journal-shell {
+  width: min(1120px, 100%);
+  padding-top: clamp(1.25rem, 3vh, 2.5rem);
+}
+
+.site-nav {
+  margin-bottom: clamp(2.5rem, 7vh, 5rem);
+  padding: 0.65rem 0 1rem;
+  border-bottom-width: 1px;
+}
+
+.site-nav a.site-brand {
+  padding: 0.6rem 0.8rem;
+  border-width: 2px;
+  font-size: 0.7rem;
+}
+
+.site-nav-links a {
+  min-height: 2.5rem;
+  padding-inline: 0.85rem;
+  border: 0;
+  background: transparent;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+}
+
+.site-nav-links a:hover { background: rgba(29, 27, 22, 0.06); }
+
+.masthead {
+  display: block;
+  min-height: 0;
+  max-width: 880px;
+  padding: 0 0 2.5rem;
+  border-bottom: 1px solid rgba(29, 27, 22, 0.25);
+}
+
+.masthead .eyebrow,
+.story-label .eyebrow {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font: 500 0.72rem/1.4 "IBM Plex Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.masthead h1 {
+  max-width: 14ch;
+  margin: 0;
+  font-size: clamp(3.1rem, 7.8vw, 6.4rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.masthead-lede {
+  max-width: 36rem;
+  margin: 1rem 0 1.5rem;
+  font: 400 clamp(1.15rem, 2vw, 1.45rem)/1.55 "DM Sans", sans-serif;
+  letter-spacing: 0;
+}
+
+.map-open-link {
+  min-height: 3.5rem;
+  padding: 0.95rem 1.4rem;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.story-section {
+  grid-template-columns: minmax(170px, 0.45fr) minmax(0, 1fr);
+  gap: clamp(2rem, 8vw, 7rem);
+  max-width: 1080px;
+  padding: clamp(2.5rem, 6vw, 5rem) 0;
+}
+
+.story-label h2 {
+  max-width: 12ch;
+  margin: 0;
+  font-size: clamp(1.75rem, 3vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.story-copy {
+  max-width: 48rem;
+  columns: 1;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  line-height: 1.8;
+}
+
+.story-copy p + p { margin-top: 1.3rem; }
+
+.flag-colophon {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  max-width: 1080px;
+  padding: 1.75rem 0 2.5rem;
+  border-top: 1px solid rgba(29, 27, 22, 0.18);
+}
+
+.flag-colophon img {
+  display: block;
+  width: clamp(120px, 17vw, 210px);
+  height: auto;
+}
+
+.site-footer { width: min(1120px, 100%); }
+
+@media (max-width: 760px) {
+  .journal-shell { padding-top: 1rem; }
+  .site-nav { margin-bottom: 2.5rem; }
+  .masthead { padding-bottom: 2rem; }
+  .masthead h1 { max-width: 11ch; font-size: clamp(2.75rem, 12vw, 4rem); }
+  .masthead-lede { font-size: 1.12rem; }
+  .story-section { grid-template-columns: 1fr; gap: 1.25rem; padding-block: 2.5rem; }
+  .story-label h2 { max-width: 18ch; }
+  .flag-colophon { justify-content: flex-start; }
+  .site-footer { align-items: flex-end; }
+}
